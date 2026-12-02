@@ -43,3 +43,18 @@ projet_STOOS_yousri_sara.pdf  ->  scindé en UC11/alt_ZOUHDI_Yousri.pdf (p1-7) +
 CAVAIGNAC Romain.docx (images internes)  ->  UC07_Manage_Shipment/diagrams + hmi (extraites)
 Projet OO system/Class Diagram.pdf (page 1)  ->  00_Global/ClassDiagram_consolide_MOGUO.png (rendu)
 ```
+
+## Réorganisation du 2026-12-02 : obligatoire / optionnel selon The_Project.pdf
+
+```
+The Project.pdf, tasks-assignement.pdf  ->  00_Sujet/
+00_Global/                               ->  01_Global/
+UC02, UC04                               ->  10_Obligatoire/F1_Utilisateurs_Acces/
+UC14, UC03, UC08                         ->  10_Obligatoire/F2_Visibilite_Stock/
+UC07, UC09, UC06                         ->  10_Obligatoire/F3_Expeditions/
+UC12, UC11                               ->  10_Obligatoire/F4_Tracabilite_Rappel/
+UC05                                     ->  10_Obligatoire/F5_Alertes/
+(nouveau)                                ->  10_Obligatoire/F6_Retrait_Ancien_Outil/
+UC01, UC15                               ->  20_Optionnel/O1_Reappro_Intelligent/
+UC13, UC10                               ->  20_Optionnel/O2_Revue_Ajustement_Reco/
+```
